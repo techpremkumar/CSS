@@ -1,0 +1,36 @@
+/* ==========================================================
+                  CSS TEXT FORMATTING
+========================================================== */
+
+/* Changes the text color */
+h1{
+    color: blue;
+}
+
+/* Applies multiple text formatting properties */
+.align{
+
+    /* Aligns text to the center */
+    text-align: center;
+
+    /* Underlines the text */
+    text-decoration: underline;
+
+    /* Converts text to uppercase */
+    text-transform: uppercase;
+
+    /* Indents the first line by 40px */
+    text-indent: 40px;
+
+    /* Adds space between letters */
+    letter-spacing: 3px;
+
+    /* Adds space between words */
+    word-spacing: 10px;
+
+    /* Sets the space between lines */
+    line-height: 30px;
+
+    /* Adds a shadow to the text */
+    text-shadow: 2px 2px 5px gray;
+}
