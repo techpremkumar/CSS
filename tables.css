@@ -1,0 +1,54 @@
+/* ==========================================================
+                    CSS TABLE PROPERTIES
+========================================================== */
+
+/* Styles the entire table */
+table{
+
+    /* Adds border around table */
+    border:2px solid black;
+
+    /* Merges borders into a single border */
+    border-collapse:collapse;
+
+    /* Sets table width */
+    width:60%;
+
+    /* Centers the table */
+    margin:auto;
+}
+
+/* Styles table header and data cells */
+th,td{
+
+    /* Border for each cell */
+    border:1px solid black;
+
+    /* Space inside each cell */
+    padding:10px;
+
+    /* Centers text */
+    text-align:center;
+
+   
+}
+
+/* Header row */
+th{
+
+    /* Background color */
+    background-color:steelblue;
+
+    /* Text color */
+    color:white;
+}
+
+/* Alternate row color */
+tr:nth-child(even){
+    background-color:#f2f2f2;
+}
+
+/* Hover effect */
+tr:hover{
+    background-color:lightyellow;
+}
