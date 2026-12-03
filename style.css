@@ -1,43 +1,24 @@
-body {
-    color: green; 
-    background-color: black;
-  }
-
-
-h3{
-    color:yellow;
-    font-size:20px;
+/* CSS selector and cascade examples */
+:root {
+    color-scheme: light;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f4f7fb;
+    color: #172033;
 }
-/*inline css */
-/*internal css */
-/*external css */
-
-/* simple selector */
-/* id selector */
-/* class selector */
-/*grouping selector */
-/* universal selector */
-
-
-#welcome1{
-    color:blue;
-}
-
-/* the above code is for id selector */
-.hi{
-    color:yellow
-}
-/*the above code is for class selector */
-a.hi{
-    color:royalblue
-}
-/* if u wnt multiple class selector then u can do like this */
-
-h1,p{
-    color:orange
-}
-/*the above code is for grouping selector */
-*{
-    color:white
-}
-/* the above code is for universal selector */
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: #f4f7fb; color: #172033; }
+.page { width: min(900px, calc(100% - 2rem)); margin: 3rem auto; padding: 2rem; background: #fff; border-radius: 16px; box-shadow: 0 8px 28px rgb(15 23 42 / 8%); }
+h1 { color: #173b72; }
+h2 { color: #2457a6; }
+h3 { color: #9a5b00; }
+h4, h5, h6 { color: #475569; }
+p { margin-block: 1rem; }
+.eyebrow { color: #64748b; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.intro { color: #475569; font-size: 1.1rem; }
+#welcome1 { color: #2563eb; }
+#welcome2 { color: #0f766e; }
+#welcome3 { color: #7c3aed; }
+.hi { color: #075985; font-weight: 700; }
+.link { display: inline-block; margin-top: .5rem; }
+a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
