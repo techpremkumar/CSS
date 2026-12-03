@@ -1,40 +1,27 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>CSS Tables</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Table Styling</title>
     <link rel="stylesheet" href="tables.css">
 </head>
 <body>
-
-<h1>Student Details</h1>
-
-<table>
-
-    <tr>
-        <th>ID</th>
-        <th>Name</th>
-        <th>Department</th>
-    </tr>
-
-    <tr>
-        <td>101</td>
-        <td>Prem</td>
-        <td>AI & DS</td>
-    </tr>
-
-    <tr>
-        <td>102</td>
-        <td>Rahul</td>
-        <td>CSE</td>
-    </tr>
-
-    <tr>
-        <td>103</td>
-        <td>Anitha</td>
-        <td>ECE</td>
-    </tr>
-
-</table>
-
+    <main>
+        <h1>Student Details</h1>
+        <div class="table-wrapper">
+            <table>
+                <caption>Example student records</caption>
+                <thead>
+                    <tr><th scope="col">ID</th><th scope="col">Name</th><th scope="col">Department</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>101</td><td>Prem</td><td>AI &amp; DS</td></tr>
+                    <tr><td>102</td><td>Rahul</td><td>CSE</td></tr>
+                    <tr><td>103</td><td>Anitha</td><td>ECE</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
 </body>
 </html>
